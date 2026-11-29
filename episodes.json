@@ -990,5 +990,13 @@
     "pub_date": "2026-11-28T17:01:45.951419+00:00",
     "duration_seconds": 250,
     "size_bytes": 2006924
+  },
+  {
+    "filename": "2026-11-29.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Sunday, November 29, 2026",
+    "description": "A focused deep dive featuring The Deep View's interview with Dr. Rebecca Hinds of Glean's Work AI Institute on why workplace AI often fails as a cultural rather than technical problem. Covers the gap between individual productivity gains and organizational results, \"coordination neglect,\" why quality metrics beat speed, the risks of treating AI agents as employees, and what happens when automation strips away the meaningful parts of our jobs.",
+    "pub_date": "2026-11-29T17:02:47.975921+00:00",
+    "duration_seconds": 418,
+    "size_bytes": 3348236
   }
 ]
