@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sun, 29 Nov 2026 17:02:47 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 17:03:30 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Monday, November 30, 2026</title>
+      <description>A year-in-review look at AI's four defining trends of 2026—efficiency over "tokenmaxxing," persistent cloud agents, safety and security challenges, and the bubble economics debate, drawn from a Deep View podcast at Microsoft Ignite. Also covered: fresh data showing AI is winning shoppers' attention but not their wallets this holiday season, and a hands-on review of Halliday's camera-free, work-focused smart glasses.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-11-30.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-11-30.mp3" length="4383500" type="audio/mpeg"/>
+      <pubDate>Mon, 30 Nov 2026 17:03:30 +0000</pubDate>
+      <itunes:duration>9:07</itunes:duration>
+      <itunes:summary>A year-in-review look at AI's four defining trends of 2026—efficiency over "tokenmaxxing," persistent cloud agents, safety and security challenges, and the bubble economics debate, drawn from a Deep View podcast at Microsoft Ignite. Also covered: fresh data showing AI is winning shoppers' attention but not their wallets this holiday season, and a hands-on review of Halliday's camera-free, work-focused smart glasses.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Sunday, November 29, 2026</title>
       <description>A focused deep dive featuring The Deep View's interview with Dr. Rebecca Hinds of Glean's Work AI Institute on why workplace AI often fails as a cultural rather than technical problem. Covers the gap between individual productivity gains and organizational results, "coordination neglect," why quality metrics beat speed, the risks of treating AI agents as employees, and what happens when automation strips away the meaningful parts of our jobs.</description>
