@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 30 Nov 2026 17:03:30 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 17:04:01 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Tuesday, December 1, 2026</title>
+      <description>Anthropic CEO Dario Amodei publishes a new essay calling for slowed AI development and government regulation—including mandatory testing and limits on recursive self-improvement—even as his company rides a record-breaking IPO. The episode also covers Amazon's new "agent-first" productivity tools (Quick Docs, Sheets, and Slides) taking direct aim at Microsoft Office, and Apple's deals with more than twenty news outlets to feed real-time reporting into Siri.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-01.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-01.mp3" length="5432588" type="audio/mpeg"/>
+      <pubDate>Tue, 01 Dec 2026 17:04:01 +0000</pubDate>
+      <itunes:duration>11:18</itunes:duration>
+      <itunes:summary>Anthropic CEO Dario Amodei publishes a new essay calling for slowed AI development and government regulation—including mandatory testing and limits on recursive self-improvement—even as his company rides a record-breaking IPO. The episode also covers Amazon's new "agent-first" productivity tools (Quick Docs, Sheets, and Slides) taking direct aim at Microsoft Office, and Apple's deals with more than twenty news outlets to feed real-time reporting into Siri.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Monday, November 30, 2026</title>
       <description>A year-in-review look at AI's four defining trends of 2026—efficiency over "tokenmaxxing," persistent cloud agents, safety and security challenges, and the bubble economics debate, drawn from a Deep View podcast at Microsoft Ignite. Also covered: fresh data showing AI is winning shoppers' attention but not their wallets this holiday season, and a hands-on review of Halliday's camera-free, work-focused smart glasses.</description>
