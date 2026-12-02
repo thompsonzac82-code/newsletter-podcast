@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 01 Dec 2026 17:04:01 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 17:03:29 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Wednesday, December 2, 2026</title>
+      <description>Today's digest centers on the enterprise AI race, covering AWS Re:Invent announcements including the open Amazon Ergo model and new agent trust, security, and cost tools, alongside Nvidia's expanding open-model lineup from its GTC event. It also looks at the crowded open-model landscape and closes with Google DeepMind's CellGemma, an AI foundation model showing promising early results in speeding up cancer drug research.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-02.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-02.mp3" length="4612364" type="audio/mpeg"/>
+      <pubDate>Wed, 02 Dec 2026 17:03:29 +0000</pubDate>
+      <itunes:duration>9:36</itunes:duration>
+      <itunes:summary>Today's digest centers on the enterprise AI race, covering AWS Re:Invent announcements including the open Amazon Ergo model and new agent trust, security, and cost tools, alongside Nvidia's expanding open-model lineup from its GTC event. It also looks at the crowded open-model landscape and closes with Google DeepMind's CellGemma, an AI foundation model showing promising early results in speeding up cancer drug research.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Tuesday, December 1, 2026</title>
       <description>Anthropic CEO Dario Amodei publishes a new essay calling for slowed AI development and government regulation—including mandatory testing and limits on recursive self-improvement—even as his company rides a record-breaking IPO. The episode also covers Amazon's new "agent-first" productivity tools (Quick Docs, Sheets, and Slides) taking direct aim at Microsoft Office, and Apple's deals with more than twenty news outlets to feed real-time reporting into Siri.</description>

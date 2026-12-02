@@ -1014,5 +1014,13 @@
     "pub_date": "2026-12-01T17:04:01.915375+00:00",
     "duration_seconds": 678,
     "size_bytes": 5432588
+  },
+  {
+    "filename": "2026-12-02.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Wednesday, December 2, 2026",
+    "description": "Today's digest centers on the enterprise AI race, covering AWS Re:Invent announcements including the open Amazon Ergo model and new agent trust, security, and cost tools, alongside Nvidia's expanding open-model lineup from its GTC event. It also looks at the crowded open-model landscape and closes with Google DeepMind's CellGemma, an AI foundation model showing promising early results in speeding up cancer drug research.",
+    "pub_date": "2026-12-02T17:03:29.856856+00:00",
+    "duration_seconds": 576,
+    "size_bytes": 4612364
   }
 ]
