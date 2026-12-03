@@ -1022,5 +1022,13 @@
     "pub_date": "2026-12-02T17:03:29.856856+00:00",
     "duration_seconds": 576,
     "size_bytes": 4612364
+  },
+  {
+    "filename": "2026-12-03.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Thursday, December 3, 2026",
+    "description": "Today's digest centers on the push to make AI practical and trustworthy, starting with Anthropic's new AWS partnership that lets enterprises run Claude models on their own premises for the first time. It also covers OpenAI expanding its proactive \"Dots\" agents to ChatGPT Plus subscribers, along with new features like in-chat purchases and EU rollout, plus a reflection on whether real scientific breakthroughs can repair AI's souring public reputation.",
+    "pub_date": "2026-12-03T17:03:40.700087+00:00",
+    "duration_seconds": 600,
+    "size_bytes": 4806476
   }
 ]
