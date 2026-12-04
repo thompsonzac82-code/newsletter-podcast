@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 17:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 17:04:08 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Friday, December 4, 2026</title>
+      <description>Tech rivals including Amazon, Apple, Google, Microsoft, OpenAI, and Anthropic join U.S. agencies in urging a faster migration to post-quantum cryptography as AI accelerates the threat to internet encryption. Also covered: Salesforce's new ChatGPTforce integration and agent infrastructure that plug company data into AI assistants, and a hands-on review of Snap's new $2,195 Spectacles, praised as the first true facial computer despite limited battery life.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-04.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-04.mp3" length="5515532" type="audio/mpeg"/>
+      <pubDate>Fri, 04 Dec 2026 17:04:08 +0000</pubDate>
+      <itunes:duration>11:29</itunes:duration>
+      <itunes:summary>Tech rivals including Amazon, Apple, Google, Microsoft, OpenAI, and Anthropic join U.S. agencies in urging a faster migration to post-quantum cryptography as AI accelerates the threat to internet encryption. Also covered: Salesforce's new ChatGPTforce integration and agent infrastructure that plug company data into AI assistants, and a hands-on review of Snap's new $2,195 Spectacles, praised as the first true facial computer despite limited battery life.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Thursday, December 3, 2026</title>
       <description>Today's digest centers on the push to make AI practical and trustworthy, starting with Anthropic's new AWS partnership that lets enterprises run Claude models on their own premises for the first time. It also covers OpenAI expanding its proactive "Dots" agents to ChatGPT Plus subscribers, along with new features like in-chat purchases and EU rollout, plus a reflection on whether real scientific breakthroughs can repair AI's souring public reputation.</description>

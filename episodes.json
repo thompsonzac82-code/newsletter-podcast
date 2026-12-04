@@ -1030,5 +1030,13 @@
     "pub_date": "2026-12-03T17:03:40.700087+00:00",
     "duration_seconds": 600,
     "size_bytes": 4806476
+  },
+  {
+    "filename": "2026-12-04.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Friday, December 4, 2026",
+    "description": "Tech rivals including Amazon, Apple, Google, Microsoft, OpenAI, and Anthropic join U.S. agencies in urging a faster migration to post-quantum cryptography as AI accelerates the threat to internet encryption. Also covered: Salesforce's new ChatGPTforce integration and agent infrastructure that plug company data into AI assistants, and a hands-on review of Snap's new $2,195 Spectacles, praised as the first true facial computer despite limited battery life.",
+    "pub_date": "2026-12-04T17:04:08.442459+00:00",
+    "duration_seconds": 689,
+    "size_bytes": 5515532
   }
 ]
