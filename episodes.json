@@ -1038,5 +1038,13 @@
     "pub_date": "2026-12-04T17:04:08.442459+00:00",
     "duration_seconds": 689,
     "size_bytes": 5515532
+  },
+  {
+    "filename": "2026-12-05.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Saturday, December 5, 2026",
+    "description": "A weekend deep dive into the hidden costs of autonomous AI agents, exploring why enterprises struggle to track spending as agents independently rack up tokens, tool calls, and compute. Features Chargebee's new open-source standard, the Agent Usage Detail Record (AUDR), which attributes every agent action back to the customer who triggered it, with commentary from product director Vinay Seshadri and a comparison to the telecom industry's Call Detail Record.",
+    "pub_date": "2026-12-05T17:01:53.159550+00:00",
+    "duration_seconds": 281,
+    "size_bytes": 2254028
   }
 ]

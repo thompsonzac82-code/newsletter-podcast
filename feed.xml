@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 04 Dec 2026 17:04:08 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 17:01:53 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Saturday, December 5, 2026</title>
+      <description>A weekend deep dive into the hidden costs of autonomous AI agents, exploring why enterprises struggle to track spending as agents independently rack up tokens, tool calls, and compute. Features Chargebee's new open-source standard, the Agent Usage Detail Record (AUDR), which attributes every agent action back to the customer who triggered it, with commentary from product director Vinay Seshadri and a comparison to the telecom industry's Call Detail Record.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-05.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-05.mp3" length="2254028" type="audio/mpeg"/>
+      <pubDate>Sat, 05 Dec 2026 17:01:53 +0000</pubDate>
+      <itunes:duration>4:41</itunes:duration>
+      <itunes:summary>A weekend deep dive into the hidden costs of autonomous AI agents, exploring why enterprises struggle to track spending as agents independently rack up tokens, tool calls, and compute. Features Chargebee's new open-source standard, the Agent Usage Detail Record (AUDR), which attributes every agent action back to the customer who triggered it, with commentary from product director Vinay Seshadri and a comparison to the telecom industry's Call Detail Record.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Friday, December 4, 2026</title>
       <description>Tech rivals including Amazon, Apple, Google, Microsoft, OpenAI, and Anthropic join U.S. agencies in urging a faster migration to post-quantum cryptography as AI accelerates the threat to internet encryption. Also covered: Salesforce's new ChatGPTforce integration and agent infrastructure that plug company data into AI assistants, and a hands-on review of Snap's new $2,195 Spectacles, praised as the first true facial computer despite limited battery life.</description>
