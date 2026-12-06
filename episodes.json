@@ -1046,5 +1046,13 @@
     "pub_date": "2026-12-05T17:01:53.159550+00:00",
     "duration_seconds": 281,
     "size_bytes": 2254028
+  },
+  {
+    "filename": "2026-12-06.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Sunday, December 6, 2026",
+    "description": "A short, single-story edition drawn from The Deep View on the fast-growing but financially risky market for enterprise AI agents. Jason Hiner previews an upcoming discussion on where agentic AI spending is going, how to navigate a crowded field of competing platforms, and findings from the IDC MarketScape 2026 vendor assessment, with a central warning to buy deliberately rather than chase the hype.",
+    "pub_date": "2026-12-06T17:01:19.249218+00:00",
+    "duration_seconds": 143,
+    "size_bytes": 1145036
   }
 ]

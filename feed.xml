@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 05 Dec 2026 17:01:53 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 06 Dec 2026 17:01:19 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Sunday, December 6, 2026</title>
+      <description>A short, single-story edition drawn from The Deep View on the fast-growing but financially risky market for enterprise AI agents. Jason Hiner previews an upcoming discussion on where agentic AI spending is going, how to navigate a crowded field of competing platforms, and findings from the IDC MarketScape 2026 vendor assessment, with a central warning to buy deliberately rather than chase the hype.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-06.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-06.mp3" length="1145036" type="audio/mpeg"/>
+      <pubDate>Sun, 06 Dec 2026 17:01:19 +0000</pubDate>
+      <itunes:duration>2:23</itunes:duration>
+      <itunes:summary>A short, single-story edition drawn from The Deep View on the fast-growing but financially risky market for enterprise AI agents. Jason Hiner previews an upcoming discussion on where agentic AI spending is going, how to navigate a crowded field of competing platforms, and findings from the IDC MarketScape 2026 vendor assessment, with a central warning to buy deliberately rather than chase the hype.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Saturday, December 5, 2026</title>
       <description>A weekend deep dive into the hidden costs of autonomous AI agents, exploring why enterprises struggle to track spending as agents independently rack up tokens, tool calls, and compute. Features Chargebee's new open-source standard, the Agent Usage Detail Record (AUDR), which attributes every agent action back to the customer who triggered it, with commentary from product director Vinay Seshadri and a comparison to the telecom industry's Call Detail Record.</description>
