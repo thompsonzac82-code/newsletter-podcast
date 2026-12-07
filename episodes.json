@@ -1054,5 +1054,13 @@
     "pub_date": "2026-12-06T17:01:19.249218+00:00",
     "duration_seconds": 143,
     "size_bytes": 1145036
+  },
+  {
+    "filename": "2026-12-07.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Monday, December 7, 2026",
+    "description": "Today's digest explores three major AI stories: Amazon's debut of Ergo, an open-weights reasoning model unveiled at Re:Invent that's challenging Nvidia's dominance in Western open models, the music industry's crackdown on AI slop as YouTube demonetizes AI-generated tracks and Tidal purges millions of songs, and Microsoft's argument for prioritizing efficiency over raw capacity. Plus quick hits on Republican pushback over Nvidia-China dealings, a DoorDash breach, TSMC's Arizona investment, and new product rollouts from Claude, Figma, and Google.",
+    "pub_date": "2026-12-07T17:02:56.092648+00:00",
+    "duration_seconds": 481,
+    "size_bytes": 3848972
   }
 ]

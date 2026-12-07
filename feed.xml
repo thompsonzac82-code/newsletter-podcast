@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sun, 06 Dec 2026 17:01:19 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 17:02:56 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Monday, December 7, 2026</title>
+      <description>Today's digest explores three major AI stories: Amazon's debut of Ergo, an open-weights reasoning model unveiled at Re:Invent that's challenging Nvidia's dominance in Western open models, the music industry's crackdown on AI slop as YouTube demonetizes AI-generated tracks and Tidal purges millions of songs, and Microsoft's argument for prioritizing efficiency over raw capacity. Plus quick hits on Republican pushback over Nvidia-China dealings, a DoorDash breach, TSMC's Arizona investment, and new product rollouts from Claude, Figma, and Google.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-07.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-07.mp3" length="3848972" type="audio/mpeg"/>
+      <pubDate>Mon, 07 Dec 2026 17:02:56 +0000</pubDate>
+      <itunes:duration>8:01</itunes:duration>
+      <itunes:summary>Today's digest explores three major AI stories: Amazon's debut of Ergo, an open-weights reasoning model unveiled at Re:Invent that's challenging Nvidia's dominance in Western open models, the music industry's crackdown on AI slop as YouTube demonetizes AI-generated tracks and Tidal purges millions of songs, and Microsoft's argument for prioritizing efficiency over raw capacity. Plus quick hits on Republican pushback over Nvidia-China dealings, a DoorDash breach, TSMC's Arizona investment, and new product rollouts from Claude, Figma, and Google.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Sunday, December 6, 2026</title>
       <description>A short, single-story edition drawn from The Deep View on the fast-growing but financially risky market for enterprise AI agents. Jason Hiner previews an upcoming discussion on where agentic AI spending is going, how to navigate a crowded field of competing platforms, and findings from the IDC MarketScape 2026 vendor assessment, with a central warning to buy deliberately rather than chase the hype.</description>
