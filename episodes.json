@@ -1062,5 +1062,13 @@
     "pub_date": "2026-12-07T17:02:56.092648+00:00",
     "duration_seconds": 481,
     "size_bytes": 3848972
+  },
+  {
+    "filename": "2026-12-08.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Tuesday, December 8, 2026",
+    "description": "Today's episode examines a maturing AI industry, starting with signs the spending boom may be cooling as Bloomberg Intelligence slashes neocloud and data center forecasts and vibe-coding startups shut down. It then covers a new \"interoperable context\" standard from OpenAI, Microsoft, Nvidia, and Notion aimed at ending vendor lock-in, plus Visa research revealing 1.2 million \"AI builders\" driving a broad surge in entrepreneurship. Also noted: the collapse of Tesla and SpaceX merger talks.",
+    "pub_date": "2026-12-08T17:03:43.171581+00:00",
+    "duration_seconds": 647,
+    "size_bytes": 5182028
   }
 ]
