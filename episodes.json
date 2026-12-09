@@ -1070,5 +1070,13 @@
     "pub_date": "2026-12-08T17:03:43.171581+00:00",
     "duration_seconds": 647,
     "size_bytes": 5182028
+  },
+  {
+    "filename": "2026-12-09.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Wednesday, December 9, 2026",
+    "description": "Today's digest explores the growing gap between AI's rapid progress and its safety guardrails, starting with new findings that China's Kimi K3.1 matches Anthropic's Claude on cyber capabilities even as Chinese labs like MiniMax and DeepSeek voluntarily slow their open-source releases amid tightening US chip export controls. It then covers Google's launch of Nano Banana 3, an image model built around precise, step-by-step control for professional workflows, and closes with how wearable startup Memories.ai pivoted its Luci pin away from consumers toward capturing first-person video to train robots.",
+    "pub_date": "2026-12-09T17:03:55.722649+00:00",
+    "duration_seconds": 659,
+    "size_bytes": 5278028
   }
 ]

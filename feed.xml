@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 08 Dec 2026 17:03:43 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 17:03:55 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Wednesday, December 9, 2026</title>
+      <description>Today's digest explores the growing gap between AI's rapid progress and its safety guardrails, starting with new findings that China's Kimi K3.1 matches Anthropic's Claude on cyber capabilities even as Chinese labs like MiniMax and DeepSeek voluntarily slow their open-source releases amid tightening US chip export controls. It then covers Google's launch of Nano Banana 3, an image model built around precise, step-by-step control for professional workflows, and closes with how wearable startup Memories.ai pivoted its Luci pin away from consumers toward capturing first-person video to train robots.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-09.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-09.mp3" length="5278028" type="audio/mpeg"/>
+      <pubDate>Wed, 09 Dec 2026 17:03:55 +0000</pubDate>
+      <itunes:duration>10:59</itunes:duration>
+      <itunes:summary>Today's digest explores the growing gap between AI's rapid progress and its safety guardrails, starting with new findings that China's Kimi K3.1 matches Anthropic's Claude on cyber capabilities even as Chinese labs like MiniMax and DeepSeek voluntarily slow their open-source releases amid tightening US chip export controls. It then covers Google's launch of Nano Banana 3, an image model built around precise, step-by-step control for professional workflows, and closes with how wearable startup Memories.ai pivoted its Luci pin away from consumers toward capturing first-person video to train robots.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Tuesday, December 8, 2026</title>
       <description>Today's episode examines a maturing AI industry, starting with signs the spending boom may be cooling as Bloomberg Intelligence slashes neocloud and data center forecasts and vibe-coding startups shut down. It then covers a new "interoperable context" standard from OpenAI, Microsoft, Nvidia, and Notion aimed at ending vendor lock-in, plus Visa research revealing 1.2 million "AI builders" driving a broad surge in entrepreneurship. Also noted: the collapse of Tesla and SpaceX merger talks.</description>
