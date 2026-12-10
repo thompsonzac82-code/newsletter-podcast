@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 17:03:55 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 17:04:20 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Thursday, December 10, 2026</title>
+      <description>A deep dive into AI's crossroads: a new Pew poll showing Americans growing markedly more wary of AI, especially over environmental impact and long-term harm, with most fearing regulators won't do enough. The episode then covers mounting calls for regulation from inside the industry, including Anthropic's Dario Amodei and Microsoft's Brad Smith, before turning to Google's launch of enterprise Gemini "Minis" coworker agents and OpenAI's "Performance Factory," a system of agents that maintains and fixes the flood of code AI is now producing.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-10.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-10.mp3" length="5742092" type="audio/mpeg"/>
+      <pubDate>Thu, 10 Dec 2026 17:04:20 +0000</pubDate>
+      <itunes:duration>11:57</itunes:duration>
+      <itunes:summary>A deep dive into AI's crossroads: a new Pew poll showing Americans growing markedly more wary of AI, especially over environmental impact and long-term harm, with most fearing regulators won't do enough. The episode then covers mounting calls for regulation from inside the industry, including Anthropic's Dario Amodei and Microsoft's Brad Smith, before turning to Google's launch of enterprise Gemini "Minis" coworker agents and OpenAI's "Performance Factory," a system of agents that maintains and fixes the flood of code AI is now producing.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Wednesday, December 9, 2026</title>
       <description>Today's digest explores the growing gap between AI's rapid progress and its safety guardrails, starting with new findings that China's Kimi K3.1 matches Anthropic's Claude on cyber capabilities even as Chinese labs like MiniMax and DeepSeek voluntarily slow their open-source releases amid tightening US chip export controls. It then covers Google's launch of Nano Banana 3, an image model built around precise, step-by-step control for professional workflows, and closes with how wearable startup Memories.ai pivoted its Luci pin away from consumers toward capturing first-person video to train robots.</description>

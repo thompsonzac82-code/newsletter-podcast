@@ -1078,5 +1078,13 @@
     "pub_date": "2026-12-09T17:03:55.722649+00:00",
     "duration_seconds": 659,
     "size_bytes": 5278028
+  },
+  {
+    "filename": "2026-12-10.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Thursday, December 10, 2026",
+    "description": "A deep dive into AI's crossroads: a new Pew poll showing Americans growing markedly more wary of AI, especially over environmental impact and long-term harm, with most fearing regulators won't do enough. The episode then covers mounting calls for regulation from inside the industry, including Anthropic's Dario Amodei and Microsoft's Brad Smith, before turning to Google's launch of enterprise Gemini \"Minis\" coworker agents and OpenAI's \"Performance Factory,\" a system of agents that maintains and fixes the flood of code AI is now producing.",
+    "pub_date": "2026-12-10T17:04:20.355332+00:00",
+    "duration_seconds": 717,
+    "size_bytes": 5742092
   }
 ]
