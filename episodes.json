@@ -1086,5 +1086,13 @@
     "pub_date": "2026-12-10T17:04:20.355332+00:00",
     "duration_seconds": 717,
     "size_bytes": 5742092
+  },
+  {
+    "filename": "2026-12-11.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Friday, December 11, 2026",
+    "description": "Today's digest explores whether society can keep pace with AI's rapid advance. We cover new Census Bureau and Implan research showing AI-driven losses of entry-level jobs rippling into billions in lost GDP, the AI Safety Institute's first voluntary standards for frontier AI and their accountability gaps, and a hands-on review of Google's new Gemini-powered Intelligent Eyewear glasses.",
+    "pub_date": "2026-12-11T17:03:47.950021+00:00",
+    "duration_seconds": 633,
+    "size_bytes": 5066636
   }
 ]
