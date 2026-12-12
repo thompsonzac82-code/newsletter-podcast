@@ -1094,5 +1094,13 @@
     "pub_date": "2026-12-11T17:03:47.950021+00:00",
     "duration_seconds": 633,
     "size_bytes": 5066636
+  },
+  {
+    "filename": "2026-12-12.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Saturday, December 12, 2026",
+    "description": "A short weekend edition built around a single sponsored piece from The Deep View, in partnership with Coder, exploring \"headless\" coding agents that trigger on events like pull requests or schedules rather than waiting for a human prompt. It covers real examples from Coder's own team, including automatic documentation checks, module scorecards, and issue triage, along with practical lessons for safely adopting agents while keeping humans in control of what ships.",
+    "pub_date": "2026-12-12T17:01:50.257981+00:00",
+    "duration_seconds": 251,
+    "size_bytes": 2014988
   }
 ]

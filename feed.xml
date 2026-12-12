@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 17:03:47 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 17:01:50 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Saturday, December 12, 2026</title>
+      <description>A short weekend edition built around a single sponsored piece from The Deep View, in partnership with Coder, exploring "headless" coding agents that trigger on events like pull requests or schedules rather than waiting for a human prompt. It covers real examples from Coder's own team, including automatic documentation checks, module scorecards, and issue triage, along with practical lessons for safely adopting agents while keeping humans in control of what ships.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-12.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-12.mp3" length="2014988" type="audio/mpeg"/>
+      <pubDate>Sat, 12 Dec 2026 17:01:50 +0000</pubDate>
+      <itunes:duration>4:11</itunes:duration>
+      <itunes:summary>A short weekend edition built around a single sponsored piece from The Deep View, in partnership with Coder, exploring "headless" coding agents that trigger on events like pull requests or schedules rather than waiting for a human prompt. It covers real examples from Coder's own team, including automatic documentation checks, module scorecards, and issue triage, along with practical lessons for safely adopting agents while keeping humans in control of what ships.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Friday, December 11, 2026</title>
       <description>Today's digest explores whether society can keep pace with AI's rapid advance. We cover new Census Bureau and Implan research showing AI-driven losses of entry-level jobs rippling into billions in lost GDP, the AI Safety Institute's first voluntary standards for frontier AI and their accountability gaps, and a hands-on review of Google's new Gemini-powered Intelligent Eyewear glasses.</description>
