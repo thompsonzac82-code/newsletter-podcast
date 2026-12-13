@@ -1102,5 +1102,13 @@
     "pub_date": "2026-12-12T17:01:50.257981+00:00",
     "duration_seconds": 251,
     "size_bytes": 2014988
+  },
+  {
+    "filename": "2026-12-13.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Sunday, December 13, 2026",
+    "description": "A weekend deep dive from The Deep View into how businesses pay for AI, and whether the traditional per-seat software licensing model still holds up as AI agents take on real work. It centers on Zendesk's new Outcome AI Platform and its bet on outcome-based pricing, covering conversational versus operational outcomes, new features like Zendesk Bridge, and the broader industry shift away from \"tokenmaxxing\" toward cost efficiency and return on investment.",
+    "pub_date": "2026-12-13T17:02:02.645247+00:00",
+    "duration_seconds": 278,
+    "size_bytes": 2228492
   }
 ]
