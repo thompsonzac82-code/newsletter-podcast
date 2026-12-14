@@ -1110,5 +1110,13 @@
     "pub_date": "2026-12-13T17:02:02.645247+00:00",
     "duration_seconds": 278,
     "size_bytes": 2228492
+  },
+  {
+    "filename": "2026-12-14.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Monday, December 14, 2026",
+    "description": "OpenAI and Databricks place opposite bets on AI's future, with OpenAI's new GPT-6.3 Astra flagship pushing one do-everything model while Databricks launches its specialized small model IR-2 for enterprise search. Salesforce's Joseph Inzerillo explains what business software can learn from Netflix-style consumer polish, plus a lightning round covering Nvidia's Jensen Huang before lawmakers, data center cooling and power strains, Anthropic's Claude Duet launch, and rising job anxiety around AI.",
+    "pub_date": "2026-12-14T17:03:40.765363+00:00",
+    "duration_seconds": 602,
+    "size_bytes": 4823756
   }
 ]
