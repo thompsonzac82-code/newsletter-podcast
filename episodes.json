@@ -1118,5 +1118,13 @@
     "pub_date": "2026-12-14T17:03:40.765363+00:00",
     "duration_seconds": 602,
     "size_bytes": 4823756
+  },
+  {
+    "filename": "2026-12-15.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Tuesday, December 15, 2026",
+    "description": "Today's digest from The Deep View explores AI's turning point, starting with OpenAI's new Skydive tool that controls your computer via live video feed at up to 26 times the speed of existing features, though its heavy token consumption could limit use. It then covers a sharp debate among economists over whether AI is harming entry-level white-collar jobs or simply reshuffling the workforce, and closes with findings from The Wall Street Journal and Boston Consulting Group showing businesses shifting from merely adopting AI to proving its ROI by redesigning how work gets done.",
+    "pub_date": "2026-12-15T17:03:34.343174+00:00",
+    "duration_seconds": 572,
+    "size_bytes": 4583756
   }
 ]

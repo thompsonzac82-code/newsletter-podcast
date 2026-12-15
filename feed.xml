@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 17:03:40 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 17:03:34 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Tuesday, December 15, 2026</title>
+      <description>Today's digest from The Deep View explores AI's turning point, starting with OpenAI's new Skydive tool that controls your computer via live video feed at up to 26 times the speed of existing features, though its heavy token consumption could limit use. It then covers a sharp debate among economists over whether AI is harming entry-level white-collar jobs or simply reshuffling the workforce, and closes with findings from The Wall Street Journal and Boston Consulting Group showing businesses shifting from merely adopting AI to proving its ROI by redesigning how work gets done.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-15.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-15.mp3" length="4583756" type="audio/mpeg"/>
+      <pubDate>Tue, 15 Dec 2026 17:03:34 +0000</pubDate>
+      <itunes:duration>9:32</itunes:duration>
+      <itunes:summary>Today's digest from The Deep View explores AI's turning point, starting with OpenAI's new Skydive tool that controls your computer via live video feed at up to 26 times the speed of existing features, though its heavy token consumption could limit use. It then covers a sharp debate among economists over whether AI is harming entry-level white-collar jobs or simply reshuffling the workforce, and closes with findings from The Wall Street Journal and Boston Consulting Group showing businesses shifting from merely adopting AI to proving its ROI by redesigning how work gets done.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Monday, December 14, 2026</title>
       <description>OpenAI and Databricks place opposite bets on AI's future, with OpenAI's new GPT-6.3 Astra flagship pushing one do-everything model while Databricks launches its specialized small model IR-2 for enterprise search. Salesforce's Joseph Inzerillo explains what business software can learn from Netflix-style consumer polish, plus a lightning round covering Nvidia's Jensen Huang before lawmakers, data center cooling and power strains, Anthropic's Claude Duet launch, and rising job anxiety around AI.</description>
