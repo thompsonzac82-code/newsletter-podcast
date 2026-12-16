@@ -1126,5 +1126,13 @@
     "pub_date": "2026-12-15T17:03:34.343174+00:00",
     "duration_seconds": 572,
     "size_bytes": 4583756
+  },
+  {
+    "filename": "2026-12-16.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Wednesday, December 16, 2026",
+    "description": "Today's theme is control in the AI creativity race. OpenAI publishes a \"Preserving Human Understanding\" manifesto promising to keep humans in the loop even at the cost of slower progress, Google launches its Lyria 4 music model with granular stem-level editing while raising thorny questions about artists' control over their own voices and likenesses, and Canva turns its revamped Dream Lab into a one-stop workspace offering creatives access to more than twenty generative AI models.",
+    "pub_date": "2026-12-16T17:03:52.639842+00:00",
+    "duration_seconds": 613,
+    "size_bytes": 4905164
   }
 ]

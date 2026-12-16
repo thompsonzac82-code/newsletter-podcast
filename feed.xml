@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Tue, 15 Dec 2026 17:03:34 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 17:03:52 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Wednesday, December 16, 2026</title>
+      <description>Today's theme is control in the AI creativity race. OpenAI publishes a "Preserving Human Understanding" manifesto promising to keep humans in the loop even at the cost of slower progress, Google launches its Lyria 4 music model with granular stem-level editing while raising thorny questions about artists' control over their own voices and likenesses, and Canva turns its revamped Dream Lab into a one-stop workspace offering creatives access to more than twenty generative AI models.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-16.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-16.mp3" length="4905164" type="audio/mpeg"/>
+      <pubDate>Wed, 16 Dec 2026 17:03:52 +0000</pubDate>
+      <itunes:duration>10:13</itunes:duration>
+      <itunes:summary>Today's theme is control in the AI creativity race. OpenAI publishes a "Preserving Human Understanding" manifesto promising to keep humans in the loop even at the cost of slower progress, Google launches its Lyria 4 music model with granular stem-level editing while raising thorny questions about artists' control over their own voices and likenesses, and Canva turns its revamped Dream Lab into a one-stop workspace offering creatives access to more than twenty generative AI models.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Tuesday, December 15, 2026</title>
       <description>Today's digest from The Deep View explores AI's turning point, starting with OpenAI's new Skydive tool that controls your computer via live video feed at up to 26 times the speed of existing features, though its heavy token consumption could limit use. It then covers a sharp debate among economists over whether AI is harming entry-level white-collar jobs or simply reshuffling the workforce, and closes with findings from The Wall Street Journal and Boston Consulting Group showing businesses shifting from merely adopting AI to proving its ROI by redesigning how work gets done.</description>
