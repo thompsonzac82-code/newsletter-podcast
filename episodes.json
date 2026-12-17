@@ -1134,5 +1134,13 @@
     "pub_date": "2026-12-16T17:03:52.639842+00:00",
     "duration_seconds": 613,
     "size_bytes": 4905164
+  },
+  {
+    "filename": "2026-12-17.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Thursday, December 17, 2026",
+    "description": "Today's digest follows one thread: who shapes AI and who benefits from its rules. It covers House Minority Leader Hakeem Jeffries' proposed AI Bill of Rights and warnings about regulatory capture by labs like Anthropic, Google's launch of its Gemini Titanium cybersecurity model and the three-way defensive AI arms race with OpenAI and Anthropic, and Salesforce's new marketing suite betting that AI chatbots are becoming the new front door to online shopping.",
+    "pub_date": "2026-12-17T17:05:01.479245+00:00",
+    "duration_seconds": 703,
+    "size_bytes": 5627276
   }
 ]
