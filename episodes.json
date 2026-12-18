@@ -1142,5 +1142,13 @@
     "pub_date": "2026-12-17T17:05:01.479245+00:00",
     "duration_seconds": 703,
     "size_bytes": 5627276
+  },
+  {
+    "filename": "2026-12-18.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Friday, December 18, 2026",
+    "description": "Today's digest centers on the AI voice race, covering Anthropic's new Quick Write dictation tool for the Claude desktop app and Meta bringing its Muse agent to smart glasses while opening its realtime voice model to developers. It also breaks down the FTC's billion-dollar fine against Google for deploying Gemini to children under thirteen without parental consent, and the broader debate over AI's risks to kids.",
+    "pub_date": "2026-12-18T17:04:20.715356+00:00",
+    "duration_seconds": 588,
+    "size_bytes": 4710476
   }
 ]
