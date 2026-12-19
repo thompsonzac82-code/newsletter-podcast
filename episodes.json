@@ -1150,5 +1150,13 @@
     "pub_date": "2026-12-18T17:04:20.715356+00:00",
     "duration_seconds": 588,
     "size_bytes": 4710476
+  },
+  {
+    "filename": "2026-12-19.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Saturday, December 19, 2026",
+    "description": "A weekend deep dive from The Deep View, in partnership with Guru, on the hidden costs of giving AI agents the context they need inside a business. It covers why agents consume roughly eight times the tokens humans do, how a \"verified knowledge layer\" aims to cut token use fivefold while reducing context bloat and data security risks, and how such a system lets companies balance powerful general-purpose models against cheaper, more secure in-house ones.",
+    "pub_date": "2026-12-19T17:02:05.925053+00:00",
+    "duration_seconds": 289,
+    "size_bytes": 2320076
   }
 ]
