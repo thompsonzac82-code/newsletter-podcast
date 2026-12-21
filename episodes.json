@@ -1158,5 +1158,13 @@
     "pub_date": "2026-12-19T17:02:05.925053+00:00",
     "duration_seconds": 289,
     "size_bytes": 2320076
+  },
+  {
+    "filename": "2026-12-21.mp3",
+    "title": "My Daily Newsletter Digest \u2014 Monday, December 21, 2026",
+    "description": "OpenAI launches GPT Live 1.2, a voice model with full-duplex video that lets ChatGPT see and respond to your camera feed in real time, alongside new voices and safety updates. Google counters with Gemini Helium, an efficient, cheaper model built for speed that's being woven into Gemini apps, Search, and Workspace. Plus a review of Luca Guadagnino's new film Artificial, a dramedy chronicling Ilya Sutskever, Sam Altman, and the OpenAI boardroom saga.",
+    "pub_date": "2026-12-21T17:03:55.295845+00:00",
+    "duration_seconds": 594,
+    "size_bytes": 4755596
   }
 ]

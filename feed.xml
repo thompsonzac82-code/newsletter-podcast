@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 17:02:05 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 17:03:55 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Monday, December 21, 2026</title>
+      <description>OpenAI launches GPT Live 1.2, a voice model with full-duplex video that lets ChatGPT see and respond to your camera feed in real time, alongside new voices and safety updates. Google counters with Gemini Helium, an efficient, cheaper model built for speed that's being woven into Gemini apps, Search, and Workspace. Plus a review of Luca Guadagnino's new film Artificial, a dramedy chronicling Ilya Sutskever, Sam Altman, and the OpenAI boardroom saga.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-21.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-21.mp3" length="4755596" type="audio/mpeg"/>
+      <pubDate>Mon, 21 Dec 2026 17:03:55 +0000</pubDate>
+      <itunes:duration>9:54</itunes:duration>
+      <itunes:summary>OpenAI launches GPT Live 1.2, a voice model with full-duplex video that lets ChatGPT see and respond to your camera feed in real time, alongside new voices and safety updates. Google counters with Gemini Helium, an efficient, cheaper model built for speed that's being woven into Gemini apps, Search, and Workspace. Plus a review of Luca Guadagnino's new film Artificial, a dramedy chronicling Ilya Sutskever, Sam Altman, and the OpenAI boardroom saga.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Saturday, December 19, 2026</title>
       <description>A weekend deep dive from The Deep View, in partnership with Guru, on the hidden costs of giving AI agents the context they need inside a business. It covers why agents consume roughly eight times the tokens humans do, how a "verified knowledge layer" aims to cut token use fivefold while reducing context bloat and data security risks, and how such a system lets companies balance powerful general-purpose models against cheaper, more secure in-house ones.</description>
