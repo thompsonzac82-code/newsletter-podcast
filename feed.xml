@@ -13,12 +13,21 @@
       <link>https://thompsonzac82-code.github.io/newsletter-podcast</link>
     </image>
     <language>en</language>
-    <lastBuildDate>Mon, 21 Dec 2026 17:03:55 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 22 Dec 2026 17:04:01 +0000</lastBuildDate>
     <itunes:author>Newsletter Podcast Agent</itunes:author>
     <itunes:category text="News"/>
     <itunes:image href="https://thompsonzac82-code.github.io/newsletter-podcast/cover.jpg"/>
     <itunes:explicit>no</itunes:explicit>
     <itunes:summary>Your email newsletters, read to you. Every weekday this show gathers the newsletters from your inbox, weaves them into a single flowing narration, and delivers one easy-to-listen digest of the day's stories — so you can catch up on the go instead of scrolling through email.</itunes:summary>
+    <item>
+      <title>My Daily Newsletter Digest — Tuesday, December 22, 2026</title>
+      <description>Today's episode digs into the AI business, led by the fierce backlash against Anthropic after it moved to restrict other researchers from using its models while exempting its own, sparking the viral "declaude" campaign and a stock dip even as it shipped two new flagship models. We also cover why 35 percent of companies are stuck in AI pilot purgatory and the five-part playbook from Amazon and Anthropic experts for scaling adoption, plus one tech writer's change of heart on AI agents after swearing off OpenAI's new Dots.</description>
+      <guid isPermaLink="false">https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-22.mp3</guid>
+      <enclosure url="https://thompsonzac82-code.github.io/newsletter-podcast/episodes/2026-12-22.mp3" length="5130956" type="audio/mpeg"/>
+      <pubDate>Tue, 22 Dec 2026 17:04:01 +0000</pubDate>
+      <itunes:duration>10:41</itunes:duration>
+      <itunes:summary>Today's episode digs into the AI business, led by the fierce backlash against Anthropic after it moved to restrict other researchers from using its models while exempting its own, sparking the viral "declaude" campaign and a stock dip even as it shipped two new flagship models. We also cover why 35 percent of companies are stuck in AI pilot purgatory and the five-part playbook from Amazon and Anthropic experts for scaling adoption, plus one tech writer's change of heart on AI agents after swearing off OpenAI's new Dots.</itunes:summary>
+    </item>
     <item>
       <title>My Daily Newsletter Digest — Monday, December 21, 2026</title>
       <description>OpenAI launches GPT Live 1.2, a voice model with full-duplex video that lets ChatGPT see and respond to your camera feed in real time, alongside new voices and safety updates. Google counters with Gemini Helium, an efficient, cheaper model built for speed that's being woven into Gemini apps, Search, and Workspace. Plus a review of Luca Guadagnino's new film Artificial, a dramedy chronicling Ilya Sutskever, Sam Altman, and the OpenAI boardroom saga.</description>
